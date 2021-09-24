@@ -1,1 +1,1 @@
-🍨 Welcome to the PickYour31 wiki!
+🍨 Welcome to the MyPick31 wiki!
